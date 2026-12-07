@@ -18,11 +18,17 @@ DeepSeek 当前输出是否含公开正文取决于模型和路由。DSH 现有�
 
 ## 安装
 
-目标宿主为 DSH Desktop 0.2.2-rc.5。安装包遵循 DSH 的包与插件注册方式。已有同名插件时可用此包升级。手动安装可将包内容放到本机的同名本地插件目录，保留 profile 对该包的链接及插件配置。重新加载插件后，契约在下一次正常提示装配中生效。
+目标宿主为 DSH 0.2.2-rc.1 及以上。桌面包与手机端 dsh-go 用的是同一套宿主 API（`systemPrompt.section/context`、`webServer.register`、`agent/pre-step`、`agent/assistant-stream`、`session/event` 在 rc.1 与 rc.5 实现一致），插件不绑定 profile 名称，`desktop`、`web` 均可安装。安装包遵循 DSH 的包与插件注册方式。已有同名插件时可用此包升级。手动安装可将包内容放到本机的同名本地插件目录，保留 profile 对该包的链接及插件配置。重新加载插件后，契约在下一次正常提示装配中生效。
 
 ```bash
 git clone https://github.com/lyjsyyds/dsh-blue-moon-translator.git
 dsh plugin install --path ./dsh-blue-moon-translator
+```
+
+手机端 dsh-go 不能对 `desktop` profile 动手（该 profile 由桌面应用独占），装到它自己的 profile 上：
+
+```bash
+dsh plugin --profile web add https://github.com/lyjsyyds/dsh-blue-moon-translator/releases/download/v0.9.1/dsh-blue-moon-translator-0.9.1.tgz
 ```
 
 全新用于已有 DSH profile 时，需要让 profile 解析到这个包，并在该 profile 的 `cordis.patch.yml` 启用同名插件。包自带的 patch 已包含注册条目，使用自动注册方式时直接复用。
