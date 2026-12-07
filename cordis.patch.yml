@@ -1,0 +1,4 @@
+# Standalone registration for the official DSH profile loader.
+- insert:
+    - id: blue-moon-translator
+      name: 'dsh-blue-moon-translator'

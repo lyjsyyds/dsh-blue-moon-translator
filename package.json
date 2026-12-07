@@ -1,0 +1,45 @@
+{
+  "name": "dsh-blue-moon-translator",
+  "version": "0.9.0",
+  "description": "面向 DSH 的 Codex 风格开工说明、阶段更新与最终交付插件。",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.5 <5",
+    "@deepseek-ai/dsh": ">=0.2.2-rc.5 <0.3.0",
+    "@deepseek-ai/dsh-system-prompt": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "lib",
+    "prompt",
+    "locale",
+    "README.md"
+  ]
+}
