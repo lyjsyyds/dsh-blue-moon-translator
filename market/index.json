@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "title": {
+    "en": "蓝月插件索引",
+    "zh": "蓝月插件索引"
+  },
+  "description": {
+    "en": "Plugins maintained by 蓝月.",
+    "zh": "蓝月维护的 DSH 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "workflow": {
+        "title": {
+          "en": "Workflow",
+          "zh": "工作流"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-blue-moon-translator",
+      "title": {
+        "en": "Blue Moon Translator",
+        "zh": "蓝月翻译"
+      },
+      "description": {
+        "en": "Codex-style execution communication for DSH: restate the task before work, a short update per stage, a closing note on what changed and what it means.",
+        "zh": "蓝月翻译——把 Codex 式的执行沟通搬进 DSH：开工复述任务、阶段短更新、收尾交代影响。"
+      },
+      "author": "蓝月",
+      "homepage": "https://github.com/lyjsyyds/dsh-blue-moon-translator",
+      "repository": {
+        "url": "https://github.com/lyjsyyds/dsh-blue-moon-translator"
+      },
+      "metadata": {
+        "category": "workflow",
+        "keywords": [
+          "codex",
+          "workflow",
+          "蓝月翻译",
+          "execution-communication"
+        ],
+        "labels": []
+      },
+      "versions": [
+        {
+          "version": "0.9.0",
+          "publishTimestamp": 1796611362,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lyjsyyds/dsh-blue-moon-translator",
+            "commit": "670daf755cfacce89d4685f0b8799aae29142aa9"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
