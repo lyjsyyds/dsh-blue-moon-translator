@@ -46,6 +46,18 @@
       },
       "versions": [
         {
+          "version": "0.9.1",
+          "publishTimestamp": 1796614464,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lyjsyyds/dsh-blue-moon-translator",
+            "commit": "a0b5f223f582ff47e47d720fa2fec9e89440c541"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
           "version": "0.9.0",
           "publishTimestamp": 1796611362,
           "source": {
