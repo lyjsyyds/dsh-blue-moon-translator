@@ -26,8 +26,8 @@
         "zh": "蓝月翻译"
       },
       "description": {
-        "en": "Codex-style execution communication for DSH: restate the task before work, a short update per stage, a closing note on what changed and what it means.",
-        "zh": "蓝月翻译——把 Codex 式的执行沟通搬进 DSH：开工复述任务、阶段短更新、收尾交代影响。"
+        "en": "Codex-style execution communication for DSH: restate the task before work, a short update per stage, a closing note on what changed and what it means. Works on desktop and mobile (dsh-go).",
+        "zh": "蓝月翻译——把 Codex 式的执行沟通搬进 DSH：开工复述任务、阶段短更新、收尾交代影响。桌面与手机端（dsh-go）通用。"
       },
       "author": "蓝月",
       "homepage": "https://github.com/lyjsyyds/dsh-blue-moon-translator",
@@ -45,6 +45,18 @@
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.9.2",
+          "publishTimestamp": 1796717079,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lyjsyyds/dsh-blue-moon-translator",
+            "commit": "457d999dd716a7034ff41cb1a9e9342eb4b4ab7d"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
         {
           "version": "0.9.1",
           "publishTimestamp": 1796614464,
