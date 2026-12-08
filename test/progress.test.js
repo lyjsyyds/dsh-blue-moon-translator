@@ -116,6 +116,7 @@ test('plugin hooks preserve native decisions and stage at most one prompt-contex
     },
     on: (event, callback) => { listeners[event] = callback; },
     effect: callback => callback(),
+    inject: (deps, callback) => callback(ctx),
     webServer: { register: () => {} },
   };
   plugin.apply(ctx);

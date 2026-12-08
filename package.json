@@ -1,7 +1,7 @@
 {
   "name": "dsh-blue-moon-translator",
-  "version": "0.9.1",
-  "description": "面向 DSH 的 Codex 风格开工说明、阶段更新与最终交付插件。",
+  "version": "0.9.2",
+  "description": "面向 DSH 的 Codex 风格开工说明、阶段更新与最终交付插件。支持桌面与手机端（dsh-go / web profile）。",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -40,6 +40,7 @@
     "lib",
     "prompt",
     "locale",
+    "install",
     "README.md"
   ],
   "dependencies": {
