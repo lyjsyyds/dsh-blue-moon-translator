@@ -1,4 +1,4 @@
-# 蓝月翻译 0.9.2
+# 蓝月翻译 0.9.3
 
 > Codex 风格的执行沟通：开工承接、阶段更新、结果与影响；只在长时间没有公开正文时补一句进阶提醒。
 
@@ -26,7 +26,7 @@ DeepSeek 当前输出是否含公开正文取决于模型和路由。DSH 现有�
 
 ## 安装
 
-目标宿主为 DSH 0.2.2-rc.1 及以上。桌面端与 dsh-go 的宿主 API（`systemPrompt.section/context`、`webServer.register`、`agent/pre-step`、`agent/assistant-stream`、`session/event`）在 rc.1 与 rc.5 逐点一致，插件不绑定 profile 名称。
+目标宿主为 DSH 0.2.2-rc.1 至 0.4.x（`engines.dsh: >=0.2.2-rc.1 <0.5.0-0`）。0.9.3 已按桌面端 0.4.0-rc.1 源码逐点核对宿主 API（`systemPrompt.section/context`、`webServer.register`、`agent/pre-step`、`agent/assistant-stream`、`session/event`、`slots.register`）：签名与载荷字段未变；0.4 起 `webServer` 路由省略 `auth` 默认要求已认证 Peer，本插件路由仍由处理器自行校验回环地址。插件不绑定 profile 名称。
 
 桌面端：插件页 → 添加插件 → 粘贴 tgz 地址；或命令行：
 
