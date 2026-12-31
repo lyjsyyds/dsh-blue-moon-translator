@@ -64,7 +64,7 @@ test('只有 systemPrompt 时：契约、提醒、事件、状态全部就位', 
   assert.equal(rec.sections[0].name, 'blue-moon:contract');
   assert.equal(rec.contexts.length, 1);
   assert.equal(rec.contexts[0].name, 'blue-moon:progress');
-  assert.deepEqual(Object.keys(rec.events).sort(), ['agent/assistant-stream', 'agent/pre-step', 'session/event']);
+  assert.deepEqual(Object.keys(rec.events).sort(), ['agent/assistant-stream', 'agent/pre-step', 'session/event', 'tools/post-execute']);
   assert.equal(rec.routes.length, 0);
 
   const text = rec.sections[0].text({ agent: undefined });
